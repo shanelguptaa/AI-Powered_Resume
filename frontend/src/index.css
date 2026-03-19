@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body { 
+  font-family: 'Inter', sans-serif; 
+  background-color: #F5F7F9; 
+  color: #1f2937; 
+  overflow-x: hidden; 
+}
+
+.float-animation { 
+  animation: float 6s ease-in-out infinite; 
+}
+
+@keyframes float { 
+  0% { transform: translateY(0px); } 
+  50% { transform: translateY(-20px); } 
+  100% { transform: translateY(0px); } 
+}
+
+.gradient-text { 
+  background: linear-gradient(135deg, #2F9F8F 0%, #5FBFB2 100%); 
+  -webkit-background-clip: text; 
+  -webkit-text-fill-color: transparent; 
+}
+body {
+  @apply transition-colors duration-300;
+}
